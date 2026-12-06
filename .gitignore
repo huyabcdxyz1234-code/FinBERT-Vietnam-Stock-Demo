@@ -5,3 +5,5 @@ __pycache__/
 .streamlit/secrets.toml
 secrets.toml
 *.log
+
+app_backup.py
